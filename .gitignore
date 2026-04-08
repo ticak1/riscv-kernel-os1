@@ -1,0 +1,19 @@
+# Build artifacts
+/build/
+/kernel
+/kernel.asm
+/.gdbinit
+
+# IDE files
+/.idea/
+/.vscode/
+
+# OS / editor noise
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
